@@ -33,7 +33,10 @@ Group all items by tags or keyword or a set of related keywords.
 
 ### Various views
 
+Stats view - List of groups (or repeatable items) and the number of times they were done in the past <week|month>
+
+(add/remove keyword and or tag filters)
+
 For every group or repeated item, provide:
 
 * Calendar view - like Github's commit calendar, (incl density too)
-* List of groups (or repeatable items) and the number of times they were done in the past <week|month>
