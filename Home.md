@@ -15,11 +15,11 @@ Also, use a large n-gram library - matching bigrams, trigrams and so on should g
 
 ### design
 
-One-line textbox at the top. frequently, recently used item grid (2xN like anydo) while the textbox is empty. Switch to stats display at the bottom that doesn't take up space.
+One-line textbox at the top. frequently, recently used item grid (2xN like anydo) while the textbox is empty, otherwise full with completion suggestions. Switch to stats display at the bottom that doesn't take up space.
 
 ### measure things
 
-* optimize for time from start to successful entry
+* optimize for minimal time from start to successful entry
 
 # Stats
 
