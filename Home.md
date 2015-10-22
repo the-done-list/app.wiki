@@ -2,7 +2,7 @@
 
 Its really important that autocomplete is smart and makes the job of entering anything super quick and easy.
 
-Use multiple ways:
+Use multiple techniques:
 
 ### fuzzy matching 
 
